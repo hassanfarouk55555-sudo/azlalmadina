@@ -1,6 +1,146 @@
 {
   "redirects": [
     {
+      "source": "/areas/makkah-awali.html",
+      "destination": "https://azlalmadina.site/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/makkah-awali.html",
+      "destination": "https://azlalmadina.site/en/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/makkah-aziziyah.html",
+      "destination": "https://azlalmadina.site/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/makkah-aziziyah.html",
+      "destination": "https://azlalmadina.site/en/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/makkah-naseem.html",
+      "destination": "https://azlalmadina.site/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/makkah-naseem.html",
+      "destination": "https://azlalmadina.site/en/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/makkah-rusayfah.html",
+      "destination": "https://azlalmadina.site/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/makkah-rusayfah.html",
+      "destination": "https://azlalmadina.site/en/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/makkah-sharai.html",
+      "destination": "https://azlalmadina.site/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/makkah-sharai.html",
+      "destination": "https://azlalmadina.site/en/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/makkah-shawqiyyah.html",
+      "destination": "https://azlalmadina.site/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/makkah-shawqiyyah.html",
+      "destination": "https://azlalmadina.site/en/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/makkah-utaybiyyah.html",
+      "destination": "https://azlalmadina.site/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/makkah-utaybiyyah.html",
+      "destination": "https://azlalmadina.site/en/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/makkah-zaher.html",
+      "destination": "https://azlalmadina.site/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/makkah-zaher.html",
+      "destination": "https://azlalmadina.site/en/areas/makkah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/jeddah-hamdaniyah.html",
+      "destination": "https://azlalmadina.site/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/jeddah-hamdaniyah.html",
+      "destination": "https://azlalmadina.site/en/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/jeddah-naim.html",
+      "destination": "https://azlalmadina.site/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/jeddah-naim.html",
+      "destination": "https://azlalmadina.site/en/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/jeddah-nuzhah.html",
+      "destination": "https://azlalmadina.site/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/jeddah-nuzhah.html",
+      "destination": "https://azlalmadina.site/en/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/jeddah-rawdah.html",
+      "destination": "https://azlalmadina.site/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/jeddah-rawdah.html",
+      "destination": "https://azlalmadina.site/en/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/jeddah-safa.html",
+      "destination": "https://azlalmadina.site/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/jeddah-safa.html",
+      "destination": "https://azlalmadina.site/en/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/jeddah-salamah.html",
+      "destination": "https://azlalmadina.site/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/jeddah-salamah.html",
+      "destination": "https://azlalmadina.site/en/areas/jeddah.html",
+      "statusCode": 301
+    },
+    {
       "source": "/services/warehouse-roof-insulation.html",
       "destination": "https://azlalmadina.site/services/warehouse-insulation.html",
       "statusCode": 301
