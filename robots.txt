@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://azlalmadina.site/sitemap.xml
+Sitemap: https://azlalmadina.site/sitemap-priority.xml
