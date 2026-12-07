@@ -59,6 +59,25 @@ section[id]{scroll-margin-top:100px}
 </style>
 <style>@media(max-width:700px){footer a:not(.social-icon){padding:7px 6px!important;min-height:28px;box-sizing:border-box}}.breadcrumb a,footer p a,footer div:not(.footer-links)>a:not(.social-icon),.contact-box>a[href^="tel"]{text-decoration:underline}</style><style>
 /* demo-c dark/gold reskin */
+/* demo-c compact */
+@media(max-width:760px){
+.project-gallery,.foam-strip{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;padding:4px 2px 12px;-webkit-overflow-scrolling:touch}
+.project-gallery .project-photo,.foam-strip .project-photo{flex:0 0 82%!important;scroll-snap-align:center}
+.project-photo img{width:100%;height:210px;object-fit:cover;display:block}
+.project-photo figcaption{padding:10px 12px!important}
+.project-photo figcaption h3{font-size:15px!important;margin:0 0 4px!important}
+.project-photo p{font-size:13px!important;line-height:1.7!important}
+.section{margin:18px 0!important}.feature{padding:14px!important;margin:12px 0!important}
+.section-title{font-size:21px!important;margin:0 0 12px!important}
+.feature h2,.feature h3{font-size:17px!important;margin:6px 0!important}
+main p{font-size:14px!important;line-height:1.75!important}
+.card{padding:10px!important}.card p{font-size:12.5px!important;line-height:1.6!important}
+details.more-box,details.areas-dd{padding:11px 14px!important;margin:8px auto!important}
+.cl{max-height:5.4em;overflow:hidden;position:relative}
+.cl.open{max-height:none}
+.clb{display:block;margin:2px auto 8px;background:none;border:1px solid #f0b429;color:#ffd76a;border-radius:18px;padding:3px 16px;font-size:12px;cursor:pointer;font-family:inherit}
+}
+
 .projects-banner{background:linear-gradient(110deg,#0a0a0a 0%,#161616 100%)!important;border-right:5px solid #f0b429!important;box-shadow:none!important}
 html{background:#0a0a0a}
 body{background:#0a0a0a!important;color:#e9eef6;padding-top:64px!important}
@@ -151,4 +170,4 @@ footer div[style*="line-height"]{line-height:1.4!important;font-size:11px}
 }</style><script>
 document.getElementById('dbtn').addEventListener('click',function(){document.getElementById('dpanel').classList.toggle('open')});
 document.querySelectorAll('.dpanel a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('dpanel').classList.remove('open')})});
-</script></body></html>
+</script><script>(function(){if(innerWidth>760)return;var en=(document.documentElement.lang||'').indexOf('en')==0,mo=en?'More':'المزيد',le=en?'Less':'أقل';document.querySelectorAll('main p').forEach(function(p){if(p.closest('.card,.contact-box,.project-photo,.breadcrumb,details,.haraj-review,form')||p.textContent.length<230)return;p.classList.add('cl');var b=document.createElement('button');b.className='clb';b.type='button';b.textContent=mo;b.onclick=function(){var o=p.classList.toggle('open');b.textContent=o?le:mo};p.after(b)})})()</script></body></html>
