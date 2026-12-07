@@ -10,6 +10,17 @@ body{background:#f6f7f9;color:#16202e;overflow-x:hidden}
 img{display:block}
 .topbar{position:fixed;top:0;right:0;left:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid #e6e9ef;display:flex;justify-content:space-between;align-items:center;padding:8px 16px}
 .topbar img{height:38px}
+.menu-btn{width:40px;height:40px;border:1.5px solid #dfe5ec;background:#fff;border-radius:11px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
+.menu-btn i{width:18px;height:2.5px;background:#0b6e4f;border-radius:2px;display:block}
+.menu-panel{position:fixed;top:57px;right:0;left:0;z-index:49;background:#fff;border-bottom:1px solid #e6e9ef;box-shadow:0 18px 34px rgba(22,32,46,.12);padding:10px 20px 14px;transform:translateY(-115%);transition:transform .35s ease}
+.menu-panel.open{transform:none}
+.menu-panel a{display:flex;justify-content:space-between;align-items:center;padding:13px 4px;border-bottom:1px solid #f0f2f6;color:#16202e;text-decoration:none;font-weight:700;font-size:14.5px}
+.menu-panel a:last-child{border:none}
+.menu-panel a span{font-size:11px;color:#9aa5b3}
+.menu-panel .m-cta{display:flex;gap:8px;margin-top:10px}
+.menu-panel .m-cta a{flex:1;justify-content:center;border-radius:11px;padding:12px;font-weight:800}
+.menu-panel .m-cta .w{background:#22c15e;color:#fff;border:none}
+.menu-panel .m-cta .c{background:#16202e;color:#fff;border:none}
 .topbar .num{font-weight:800;font-size:14px;color:#0b6e4f;text-decoration:none}
 .hero{position:relative;padding:76px 20px 40px;background:linear-gradient(180deg,#0b6e4f 0%,#0b6e4f 55%,#f6f7f9 55%)}
 .hero .kicker{display:inline-block;background:rgba(255,255,255,.16);color:#d9f5e9;font-size:12px;font-weight:700;padding:7px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.25)}
@@ -27,7 +38,7 @@ img{display:block}
 .counters .c{flex:1;background:#fff;border:1px solid #e6e9ef;border-radius:16px;padding:16px 6px;text-align:center;box-shadow:0 4px 14px rgba(22,32,46,.05)}
 .counters .n{font-size:26px;font-weight:900;color:#0b6e4f}
 .counters .t{font-size:11px;color:#7c8898;margin-top:3px;font-weight:700}
-section{padding:34px 20px 8px}
+section{padding:34px 20px 8px;scroll-margin-top:64px}
 .sec-head{margin-bottom:18px}
 .sec-head .small{color:#0b6e4f;font-weight:800;font-size:12px}
 .sec-head h2{font-size:23px;font-weight:900;margin-top:4px;line-height:1.5}
@@ -73,9 +84,17 @@ section{padding:34px 20px 8px}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.strip{animation:none}}
 </style></head><body>
-<div class="topbar"><img src="/og-share.png?v=4" alt="عزل المدينة"><a class="num" href="tel:0566038997">0566038997</a></div>
+<div class="topbar"><img src="/og-share.png?v=4" alt="عزل المدينة"><div style="display:flex;gap:8px;align-items:center"><a class="num" href="tel:0566038997">0566038997</a><div class="menu-btn" id="mbtn" aria-label="القائمة"><i></i><i></i><i></i></div></div></div>
+<nav class="menu-panel" id="mpanel">
+<a href="#svc">خدماتنا <span>فوم، مائي، خزانات، تسربات</span></a>
+<a href="#ba">قبل وبعد <span>اسحب وشوف الفرق</span></a>
+<a href="#works">من شغلنا <span>صور حقيقية</span></a>
+<a href="#steps">طريقة العمل <span>4 خطوات</span></a>
+<a href="#areas">أين نعمل <span>المدينة، مكة، جدة</span></a>
+<div class="m-cta"><a class="w" href="https://wa.me/966566038997?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D8%AF%D8%A7%D8%AE%D9%84%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9">واتساب</a><a class="c" href="tel:0566038997">اتصال</a></div>
+</nav>
 <header class="hero">
-<span class="kicker">عزل المدينة</span>
+<span class="kicker">شركة عزل بالمدينة المنورة</span>
 <h1>عزل أسطح وخزانات<br><span>فوم ومائي وحراري</span></h1>
 <p class="lead">فوم بولي يوريثان وعزل مائي بضمان مكتوب 10 سنوات، ومعاينة مجانية داخل المدينة المنورة.</p>
 <div class="hero-photos">
@@ -93,7 +112,7 @@ section{padding:34px 20px 8px}
 <div class="c"><div class="n" data-n="3">0</div><div class="t">مدن نخدمها</div></div>
 <div class="c"><div class="n" data-n="6">0</div><div class="t">خدمات عزل</div></div>
 </div>
-<section class="reveal">
+<section class="reveal" id="svc">
 <div class="sec-head"><div class="small">خدماتنا</div><h2>كل أنواع العزل في مكان واحد</h2></div>
 <div class="svc">
 <div class="card"><div class="ic"><i></i></div><div><b>عزل فوم الأسطح والشينكو</b><p>فوم بولي يوريثان، حراري ومائي بطبقة واحدة</p></div></div>
@@ -102,7 +121,7 @@ section{padding:34px 20px 8px}
 <div class="card"><div class="ic v4"><i></i></div><div><b>كشف تسربات المياه</b><p>تحديد دقيق لمكان التسرب قبل الإصلاح</p></div></div>
 </div>
 </section>
-<section class="reveal">
+<section class="reveal" id="ba">
 <div class="sec-head"><div class="small">قبل وبعد</div><h2>اسحب وشوف الفرق بنفسك</h2></div>
 <div class="ba"><div class="stage" id="ba">
 <img src="/images/thumbs/قبل-العزل-سطح-خرساني-متشقق-1.webp" alt="سطح خرساني قبل العزل">
@@ -113,14 +132,14 @@ section{padding:34px 20px 8px}
 <div class="cap">سطح خرساني قبل العزل، وسطح بعد تنفيذ الفوم وطبقة الحماية. من أعمالنا الحقيقية.</div>
 </div>
 </section>
-<section class="reveal" style="padding-right:0;padding-left:0">
+<section class="reveal" id="works" style="padding-right:0;padding-left:0">
 <div class="sec-head" style="padding:0 20px"><div class="small">من شغلنا</div><h2>صور حقيقية من مواقع العمل</h2></div>
 <div class="strip-wrap"><div class="strip">
 <img src="/images/thumbs/قبل-العزل-سطح-خرساني-متشقق-3.webp" alt=""><img src="/images/thumbs/رش-الفوم-أثناء-التنفيذ-سطح-خرساني.webp" alt=""><img src="/images/thumbs/بعد-عزل-الفوم-سطح-خرساني-أبيض.webp" alt=""><img src="/images/thumbs/عزل-فوم-سطح-هنجر-معدني-مموج-منظر-عام.webp" alt=""><img src="/images/thumbs/لحام-لفائف-الممبرين-بالنار.webp" alt=""><img src="/images/thumbs/اختبار-المياه-بعد-عزل-الممبرين.webp" alt=""><img src="/images/thumbs/عزل-فوم-حافة-سطح-معدني-عن-قرب.webp" alt="">
 <img src="/images/thumbs/قبل-العزل-سطح-خرساني-متشقق-3.webp" alt=""><img src="/images/thumbs/رش-الفوم-أثناء-التنفيذ-سطح-خرساني.webp" alt=""><img src="/images/thumbs/بعد-عزل-الفوم-سطح-خرساني-أبيض.webp" alt=""><img src="/images/thumbs/عزل-فوم-سطح-هنجر-معدني-مموج-منظر-عام.webp" alt=""><img src="/images/thumbs/لحام-لفائف-الممبرين-بالنار.webp" alt=""><img src="/images/thumbs/اختبار-المياه-بعد-عزل-الممبرين.webp" alt=""><img src="/images/thumbs/عزل-فوم-حافة-سطح-معدني-عن-قرب.webp" alt="">
 </div></div>
 </section>
-<section class="reveal">
+<section class="reveal" id="steps">
 <div class="sec-head"><div class="small">طريقة العمل</div><h2>من المعاينة إلى الضمان</h2></div>
 <div class="steps">
 <div class="step"><div class="no">1</div><div><b>معاينة مجانية</b><p>نزور الموقع داخل المدينة المنورة ونقيس ونحدد أنسب نوع عزل</p></div></div>
@@ -129,7 +148,7 @@ section{padding:34px 20px 8px}
 <div class="step"><div class="no">4</div><div><b>ضمان مكتوب 10 سنوات</b><p>تستلم ضمانا مكتوبا على العمل بعد الاستلام</p></div></div>
 </div>
 </section>
-<section class="reveal">
+<section class="reveal" id="areas">
 <div class="sec-head"><div class="small">أين نعمل</div><h2>نخدم المدينة ومكة وجدة</h2></div>
 <div class="areas"><span>المدينة المنورة</span><span>مكة المكرمة</span><span>جدة</span></div>
 </section>
@@ -143,6 +162,9 @@ section{padding:34px 20px 8px}
 <a class="call" href="tel:0566038997">اتصال: 0566038997</a>
 </div>
 <script>
+var mbtn=document.getElementById('mbtn'),mpanel=document.getElementById('mpanel');
+mbtn.addEventListener('click',function(){mpanel.classList.toggle('open')});
+mpanel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mpanel.classList.remove('open')})});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,n=+el.dataset.n,st=null;co.unobserve(el);
