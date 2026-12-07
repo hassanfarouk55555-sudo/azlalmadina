@@ -1,0 +1,134 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>عزل المدينة | نموذج ب</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box;font-family:'Almarai',sans-serif}
+body{background:#0e1420;color:#eef2f8;overflow-x:hidden}
+img{display:block}
+.topbar{position:fixed;top:0;right:0;left:0;z-index:50;background:rgba(14,20,32,.85);backdrop-filter:blur(10px);border-bottom:1px solid #1e2a3f;display:flex;justify-content:space-between;align-items:center;padding:8px 16px}
+.topbar img{height:38px;border-radius:8px}
+.topbar .num{font-weight:800;font-size:14px;color:#f0b429;text-decoration:none}
+.hero{position:relative;min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;padding:80px 20px 34px;overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,20,32,.4),rgba(14,20,32,.88) 70%,#0e1420)}
+.hero .in{position:relative}
+.hero .kicker{display:inline-block;border:1px solid #f0b429;color:#f0b429;font-size:12px;font-weight:700;padding:7px 14px;border-radius:99px}
+.hero h1{font-size:38px;font-weight:800;line-height:1.35;margin-top:16px}
+.hero h1 span{color:#f0b429}
+.hero .lead{color:#b8c4d6;font-size:15px;line-height:1.95;margin-top:12px;font-weight:300}
+.hero .cta-row{display:flex;gap:10px;margin-top:22px}
+.btn-main{flex:1;background:#f0b429;color:#241a02;text-align:center;padding:15px;border-radius:12px;font-weight:800;font-size:15px;text-decoration:none}
+.btn-ghost{flex:1;background:transparent;color:#eef2f8;border:1.5px solid #3a4a66;text-align:center;padding:15px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none}
+.counters{display:flex;border-top:1px solid #1e2a3f;border-bottom:1px solid #1e2a3f;margin-top:6px}
+.counters .c{flex:1;text-align:center;padding:18px 4px;border-left:1px solid #1e2a3f}
+.counters .c:last-child{border:none}
+.counters .n{font-size:28px;font-weight:800;color:#f0b429}
+.counters .t{font-size:11px;color:#8fa0b8;margin-top:3px}
+section{padding:38px 20px 10px}
+.sec-head{margin-bottom:20px}
+.sec-head .small{color:#f0b429;font-weight:700;font-size:12px;letter-spacing:.5px}
+.sec-head h2{font-size:24px;font-weight:800;margin-top:6px;line-height:1.5}
+.gallery{position:relative}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 14px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 78%;scroll-snap-align:center;margin:0}
+.gal img{width:100%;height:240px;object-fit:cover;border-radius:18px;border:1px solid #26344d}
+.gal figcaption{font-size:12px;color:#8fa0b8;margin-top:8px;line-height:1.7;text-align:center}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:4px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#2c3b56;display:block;transition:.3s}
+.dots i.on{background:#f0b429;width:20px;border-radius:99px}
+.svc{display:grid;gap:10px}
+.svc .card{background:#141c2c;border:1px solid #1e2a3f;border-radius:16px;padding:18px;position:relative;overflow:hidden}
+.svc .card::before{content:"";position:absolute;top:0;right:0;width:4px;height:100%;background:#f0b429}
+.svc b{font-size:15.5px;font-weight:800}
+.svc p{font-size:12.5px;color:#8fa0b8;margin-top:5px;line-height:1.8;font-weight:300}
+.svc .idx{position:absolute;left:14px;top:12px;font-size:26px;font-weight:800;color:#1e2a3f}
+.why{display:grid;gap:10px}
+.why .w{display:flex;gap:12px;align-items:center;background:#141c2c;border:1px solid #1e2a3f;border-radius:14px;padding:14px 16px}
+.why .chk{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid #f0b429;color:#f0b429;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+.why b{font-size:14px;font-weight:700}
+.cta-band{margin:34px 20px 10px;background:linear-gradient(135deg,#f0b429,#d99a12);border-radius:20px;padding:26px 20px;text-align:center;color:#241a02}
+.cta-band h2{font-size:22px;font-weight:800;line-height:1.5}
+.cta-band p{font-size:13px;margin-top:8px;font-weight:700;color:#4a3806}
+.cta-band a{display:block;margin-top:16px;background:#0e1420;color:#f0b429;padding:15px;border-radius:12px;font-weight:800;font-size:15px;text-decoration:none}
+.foot{margin:26px 20px 110px;text-align:center;color:#5b6b84;font-size:12px;line-height:2}
+.dock{position:fixed;bottom:0;right:0;left:0;z-index:50;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(14,20,32,.94);backdrop-filter:blur(10px);border-top:1px solid #1e2a3f}
+.dock a{flex:1;text-align:center;padding:13px;border-radius:12px;font-weight:800;font-size:14px;text-decoration:none}
+.dock .wa{background:#22c15e;color:#fff}
+.dock .call{background:#f0b429;color:#241a02}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<div class="topbar"><img src="/og-share.png?v=4" alt="عزل المدينة"><a class="num" href="tel:0566038997">0566038997</a></div>
+<header class="hero">
+<img class="bg" src="/images/تغطية-الفوم-سطح-معدني-مموج-بالمدينة-المنورة.webp" alt="">
+<div class="veil"></div>
+<div class="in">
+<span class="kicker">شركة عزل بالمدينة المنورة</span>
+<h1>سطحك يستاهل<br><span>عزلا يدوم</span></h1>
+<p class="lead">فوم بولي يوريثان وعزل مائي وحراري بضمان مكتوب 10 سنوات، ومعاينة مجانية داخل المدينة المنورة.</p>
+<div class="cta-row">
+<a class="btn-main" href="https://wa.me/966566038997?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D8%AF%D8%A7%D8%AE%D9%84%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9">اطلب معاينة مجانية</a>
+<a class="btn-ghost" href="tel:0566038997">اتصل الآن</a>
+</div>
+</div>
+</header>
+<div class="counters">
+<div class="c"><div class="n" data-n="10">0</div><div class="t">سنوات ضمان مكتوب</div></div>
+<div class="c"><div class="n" data-n="3">0</div><div class="t">مدن نخدمها</div></div>
+<div class="c"><div class="n" data-n="6">0</div><div class="t">خدمات عزل</div></div>
+</div>
+<section class="reveal" style="padding-right:0;padding-left:0">
+<div class="sec-head" style="padding:0 20px"><div class="small">من شغلنا</div><h2>معرض أعمال حقيقي، اسحب للتصفح</h2></div>
+<div class="gallery"><div class="gal" id="gal">
+<figure><img src="/images/thumbs/رش-الفوم-أثناء-التنفيذ-سطح-خرساني.webp" alt=""><figcaption>رش فوم العزل أثناء التنفيذ على سطح خرساني</figcaption></figure>
+<figure><img src="/images/thumbs/بعد-عزل-الفوم-سطح-خرساني-أبيض.webp" alt=""><figcaption>سطح بعد تنفيذ الفوم وطبقة الحماية</figcaption></figure>
+<figure><img src="/images/thumbs/عزل-فوم-سطح-هنجر-معدني-مموج-منظر-عام.webp" alt=""><figcaption>منظر عام لسقف هنجر معدني بعد الفوم</figcaption></figure>
+<figure><img src="/images/thumbs/لحام-لفائف-الممبرين-بالنار.webp" alt=""><figcaption>لحام لفائف الممبرين أثناء العزل المائي</figcaption></figure>
+<figure><img src="/images/thumbs/اختبار-المياه-بعد-عزل-الممبرين.webp" alt=""><figcaption>اختبار تجميع المياه على سطح بعد العزل</figcaption></figure>
+<figure><img src="/images/thumbs/طبقة-فوم-سطح-معدني-مموج-عن-قرب.webp" alt=""><figcaption>طبقة الفوم على سطح معدني عن قرب</figcaption></figure>
+</div></div>
+<div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+<section class="reveal">
+<div class="sec-head"><div class="small">خدماتنا</div><h2>حلول العزل الكاملة</h2></div>
+<div class="svc">
+<div class="card"><span class="idx">01</span><b>عزل فوم الأسطح والشينكو</b><p>فوم بولي يوريثان يعزل حراريا ومائيا بطبقة واحدة متصلة بلا فواصل</p></div>
+<div class="card"><span class="idx">02</span><b>العزل المائي بالممبرين</b><p>لفائف ملحومة بالنار للأسطح والحمامات مع اختبار بالمياه</p></div>
+<div class="card"><span class="idx">03</span><b>عزل الخزانات</b><p>معالجة الشروخ وطلاء داخلي آمن لمياه الشرب</p></div>
+<div class="card"><span class="idx">04</span><b>كشف تسربات المياه</b><p>تحديد دقيق لمكان التسرب قبل أي إصلاح</p></div>
+</div>
+</section>
+<section class="reveal">
+<div class="sec-head"><div class="small">ليش إحنا</div><h2>وش يميز شغلنا</h2></div>
+<div class="why">
+<div class="w"><div class="chk">✓</div><b>ضمان مكتوب 10 سنوات على التنفيذ</b></div>
+<div class="w"><div class="chk">✓</div><b>معاينة مجانية داخل المدينة المنورة</b></div>
+<div class="w"><div class="chk">✓</div><b>نخدم المدينة ومكة وجدة</b></div>
+<div class="w"><div class="chk">✓</div><b>صور مواقعنا كلها من شغلنا الحقيقي</b></div>
+</div>
+</section>
+<div class="cta-band reveal">
+<h2>المعاينة مجانية، والضمان 10 سنوات</h2>
+<p>أرسل موقعك واتساب ونحدد موعد المعاينة</p>
+<a href="https://wa.me/966566038997?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D8%AF%D8%A7%D8%AE%D9%84%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9">تواصل واتساب الآن</a>
+</div>
+<div class="foot">عزل المدينة — عزل أسطح وخزانات بالمدينة المنورة ومكة وجدة<br>0566038997</div>
+<div class="dock">
+<a class="wa" href="https://wa.me/966566038997?text=%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9%20%D8%AF%D8%A7%D8%AE%D9%84%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9">واتساب</a>
+<a class="call" href="tel:0566038997">اتصال: 0566038997</a>
+</div>
+<script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,n=+el.dataset.n,st=null;co.unobserve(el);
+function tick(ts){if(!st)st=ts;var p=Math.min((ts-st)/900,1);el.textContent=Math.round(n*p);if(p<1)requestAnimationFrame(tick)}
+requestAnimationFrame(tick)})},{threshold:.4});
+document.querySelectorAll('.counters .n').forEach(function(el){co.observe(el)});
+var gal=document.getElementById('gal'),dots=document.getElementById('dots').children;
+gal.addEventListener('scroll',function(){var w=gal.querySelector('figure').offsetWidth+12,i=Math.round(Math.abs(gal.scrollLeft)/w);i=Math.min(Math.max(i,0),dots.length-1);for(var k=0;k<dots.length;k++)dots[k].className=k===i?'on':''});
+</script>
+</body></html>
