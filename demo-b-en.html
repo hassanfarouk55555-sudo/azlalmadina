@@ -1,0 +1,156 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Azl Al-Madina | Demo B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;box-sizing:border-box;font-family:'Almarai',sans-serif}
+html{scroll-behavior:smooth}
+body{background:#0e1420;color:#eef2f8;overflow-x:hidden}
+img{display:block}
+.topbar{position:fixed;top:0;right:0;left:0;z-index:50;background:rgba(14,20,32,.85);backdrop-filter:blur(10px);border-bottom:1px solid #1e2a3f;display:flex;justify-content:space-between;align-items:center;padding:8px 16px}
+.topbar img{height:40px}
+.menu-btn{width:40px;height:40px;border:1.5px solid #2c3b56;background:#141c2c;border-radius:11px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
+.menu-btn i{width:18px;height:2.5px;background:#f0b429;border-radius:2px;display:block}
+.lang-pill{border:1.5px solid #2c3b56;background:#141c2c;border-radius:99px;padding:9px 13px;font-size:12px;font-weight:800;color:#f0b429;text-decoration:none}
+.menu-panel{position:fixed;top:59px;right:0;left:0;z-index:49;background:#101828;border-bottom:1px solid #1e2a3f;box-shadow:0 18px 34px rgba(0,0,0,.5);padding:10px 20px 14px;transform:translateY(-115%);transition:transform .35s ease}
+.menu-panel.open{transform:none}
+.menu-panel a{display:flex;justify-content:space-between;align-items:center;padding:13px 4px;border-bottom:1px solid #1c2740;color:#eef2f8;text-decoration:none;font-weight:700;font-size:14.5px}
+.menu-panel a:last-child{border:none}
+.menu-panel a span{font-size:11px;color:#5b6b84}
+.menu-panel .m-cta{display:flex;gap:8px;margin-top:10px}
+.menu-panel .m-cta a{flex:1;justify-content:center;border-radius:11px;padding:12px;font-weight:800;border:none}
+.menu-panel .m-cta .w{background:#22c15e;color:#fff}
+.menu-panel .m-cta .c{background:#f0b429;color:#241a02}
+.topbar .num{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-weight:800;font-size:14px;color:#f0b429;text-decoration:none}
+.hero{position:relative;min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;padding:80px 20px 34px;overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,20,32,.4),rgba(14,20,32,.88) 70%,#0e1420)}
+.hero .in{position:relative}
+.hero .kicker{display:inline-block;border:1px solid #f0b429;color:#f0b429;font-size:12px;font-weight:700;padding:7px 14px;border-radius:99px}
+.hero h1{font-size:38px;font-weight:800;line-height:1.35;margin-top:16px}
+.hero h1 span{color:#f0b429}
+.hero .lead{color:#b8c4d6;font-size:15px;line-height:1.95;margin-top:12px;font-weight:300}
+.hero .cta-row{display:flex;gap:10px;margin-top:22px}
+.btn-main{flex:1;background:#f0b429;color:#241a02;text-align:center;padding:15px;border-radius:12px;font-weight:800;font-size:15px;text-decoration:none}
+.btn-ghost{flex:1;background:transparent;color:#eef2f8;border:1.5px solid #3a4a66;text-align:center;padding:15px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none}
+.counters{display:flex;border-top:1px solid #1e2a3f;border-bottom:1px solid #1e2a3f;margin-top:6px}
+.counters .c{flex:1;text-align:center;padding:18px 4px;border-left:1px solid #1e2a3f}
+.counters .c:last-child{border:none}
+.counters .n{font-size:28px;font-weight:800;color:#f0b429}
+.counters .t{font-size:11px;color:#8fa0b8;margin-top:3px}
+section{padding:38px 20px 10px;scroll-margin-top:66px}
+.sec-head{margin-bottom:20px}
+.sec-head .small{color:#f0b429;font-weight:700;font-size:12px;letter-spacing:.5px}
+.sec-head h2{font-size:24px;font-weight:800;margin-top:6px;line-height:1.5}
+.gallery{position:relative}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 14px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 78%;scroll-snap-align:center;margin:0}
+.gal img{width:100%;height:240px;object-fit:cover;border-radius:18px;border:1px solid #26344d}
+.gal figcaption{font-size:12px;color:#8fa0b8;margin-top:8px;line-height:1.7;text-align:center}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:4px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#2c3b56;display:block;transition:.3s}
+.dots i.on{background:#f0b429;width:20px;border-radius:99px}
+.svc{display:grid;gap:10px}
+.svc .card{background:#141c2c;border:1px solid #1e2a3f;border-radius:16px;padding:18px;position:relative;overflow:hidden}
+.svc .card::before{content:"";position:absolute;top:0;right:0;width:4px;height:100%;background:#f0b429}
+.svc b{font-size:15.5px;font-weight:800}
+.svc p{font-size:12.5px;color:#8fa0b8;margin-top:5px;line-height:1.8;font-weight:300}
+.svc .idx{position:absolute;left:14px;top:12px;font-size:26px;font-weight:800;color:#1e2a3f}
+.why{display:grid;gap:10px}
+.why .w{display:flex;gap:12px;align-items:center;background:#141c2c;border:1px solid #1e2a3f;border-radius:14px;padding:14px 16px}
+.why .chk{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid #f0b429;color:#f0b429;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+.why b{font-size:14px;font-weight:700}
+.cta-band{margin:34px 20px 10px;background:linear-gradient(135deg,#f0b429,#d99a12);border-radius:20px;padding:26px 20px;text-align:center;color:#241a02}
+.cta-band h2{font-size:22px;font-weight:800;line-height:1.5}
+.cta-band p{font-size:13px;margin-top:8px;font-weight:700;color:#4a3806}
+.cta-band a{display:block;margin-top:16px;background:#0e1420;color:#f0b429;padding:15px;border-radius:12px;font-weight:800;font-size:15px;text-decoration:none}
+.foot{margin:26px 20px 110px;text-align:center;color:#5b6b84;font-size:12px;line-height:2}
+.dock{position:fixed;bottom:0;right:0;left:0;z-index:50;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(14,20,32,.94);backdrop-filter:blur(10px);border-top:1px solid #1e2a3f}
+.dock a{flex:1;text-align:center;padding:13px;border-radius:12px;font-weight:800;font-size:14px;text-decoration:none}
+.dock .wa{background:#22c15e;color:#fff}
+.dock .call{background:#f0b429;color:#241a02}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<div class="topbar"><img src="data:image/png;base64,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" alt="Azl Al-Madina"><a class="num" href="tel:0566038997">0566038997</a><div style="display:flex;gap:8px;align-items:center"><a class="lang-pill" href="/demo-b.html">العربية</a><div class="menu-btn" id="mbtn" aria-label="Menu"><i></i><i></i><i></i></div></div></div>
+<nav class="menu-panel" id="mpanel">
+<a href="#works">Our Work <span>Real photo gallery</span></a>
+<a href="#svc">Our Services <span>Complete insulation solutions</span></a>
+<a href="#why">Why Us <span>What sets our work apart</span></a>
+<div class="m-cta"><a class="w" href="https://wa.me/966566038997?text=I%20want%20a%20free%20inspection%20in%20Madinah">WhatsApp</a><a class="c" href="tel:0566038997">Call</a></div>
+</nav>
+<header class="hero">
+<img class="bg" src="/images/تغطية-الفوم-سطح-معدني-مموج-بالمدينة-المنورة.webp" alt="">
+<div class="veil"></div>
+<div class="in">
+<span class="kicker">Insulation Company in Madinah</span>
+<h1>Your roof deserves<br><span>insulation that lasts</span></h1>
+<p class="lead">Polyurethane foam, waterproofing and thermal insulation with a written 10-year warranty, plus a free inspection inside Madinah.</p>
+<div class="cta-row">
+<a class="btn-main" href="https://wa.me/966566038997?text=I%20want%20a%20free%20inspection%20in%20Madinah">Book a Free Inspection</a>
+<a class="btn-ghost" href="tel:0566038997">Call Now</a>
+</div>
+</div>
+</header>
+<div class="counters">
+<div class="c"><div class="n" data-n="10">0</div><div class="t">Years Written Warranty</div></div>
+<div class="c"><div class="n" data-n="3">0</div><div class="t">Cities Served</div></div>
+<div class="c"><div class="n" data-n="6">0</div><div class="t">Insulation Services</div></div>
+</div>
+<section class="reveal" id="works" style="padding-right:0;padding-left:0">
+<div class="sec-head" style="padding:0 20px"><div class="small">Our Work</div><h2>A real work gallery, swipe to browse</h2></div>
+<div class="gallery"><div class="gal" id="gal">
+<figure><img src="/images/thumbs/رش-الفوم-أثناء-التنفيذ-سطح-خرساني.webp" alt=""><figcaption>Spraying insulation foam on a concrete roof</figcaption></figure>
+<figure><img src="/images/thumbs/بعد-عزل-الفوم-سطح-خرساني-أبيض.webp" alt=""><figcaption>Roof after foam application and protective coat</figcaption></figure>
+<figure><img src="/images/thumbs/عزل-فوم-سطح-هنجر-معدني-مموج-منظر-عام.webp" alt=""><figcaption>Overview of a corrugated metal hangar roof after foam</figcaption></figure>
+<figure><img src="/images/thumbs/لحام-لفائف-الممبرين-بالنار.webp" alt=""><figcaption>Torch-welding membrane rolls during waterproofing</figcaption></figure>
+<figure><img src="/images/thumbs/اختبار-المياه-بعد-عزل-الممبرين.webp" alt=""><figcaption>Water ponding test on an insulated roof</figcaption></figure>
+<figure><img src="/images/thumbs/طبقة-فوم-سطح-معدني-مموج-عن-قرب.webp" alt=""><figcaption>Foam layer on a metal roof up close</figcaption></figure>
+</div></div>
+<div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+</section>
+<section class="reveal" id="svc">
+<div class="sec-head"><div class="small">Our Services</div><h2>Complete insulation solutions</h2></div>
+<div class="svc">
+<div class="card"><span class="idx">01</span><b>Roof &amp; Shinko Foam Insulation</b><p>Polyurethane foam insulates thermally and waterproofs in one seamless layer</p></div>
+<div class="card"><span class="idx">02</span><b>Membrane Waterproofing</b><p>Torch-welded rolls for roofs and bathrooms, water-tested</p></div>
+<div class="card"><span class="idx">03</span><b>Tank Insulation</b><p>Crack treatment and safe interior coating for drinking water</p></div>
+<div class="card"><span class="idx">04</span><b>Water Leak Detection</b><p>Precise leak location before any repair</p></div>
+</div>
+</section>
+<section class="reveal" id="why">
+<div class="sec-head"><div class="small">Why Us</div><h2>What sets our work apart</h2></div>
+<div class="why">
+<div class="w"><div class="chk">✓</div><b>Written 10-year warranty on execution</b></div>
+<div class="w"><div class="chk">✓</div><b>Free inspection inside Madinah</b></div>
+<div class="w"><div class="chk">✓</div><b>Serving Madinah, Makkah &amp; Jeddah</b></div>
+<div class="w"><div class="chk">✓</div><b>All our site photos are from our real work</b></div>
+</div>
+</section>
+<div class="cta-band reveal">
+<h2>Free inspection, 10-year warranty</h2>
+<p>Send your location on WhatsApp and we will set the inspection time</p>
+<a href="https://wa.me/966566038997?text=I%20want%20a%20free%20inspection%20in%20Madinah">Contact us on WhatsApp</a>
+</div>
+<div class="foot">Azl Al-Madina — roof and tank insulation in Madinah, Makkah &amp; Jeddah<br>0566038997</div>
+<div class="dock">
+<a class="wa" href="https://wa.me/966566038997?text=I%20want%20a%20free%20inspection%20in%20Madinah">WhatsApp</a>
+<a class="call" href="tel:0566038997">Call: 0566038997</a>
+</div>
+<script>
+var mbtn=document.getElementById('mbtn'),mpanel=document.getElementById('mpanel');
+mbtn.addEventListener('click',function(){mpanel.classList.toggle('open')});
+mpanel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mpanel.classList.remove('open')})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,n=+el.dataset.n,st=null;co.unobserve(el);
+function tick(ts){if(!st)st=ts;var p=Math.min((ts-st)/900,1);el.textContent=Math.round(n*p);if(p<1)requestAnimationFrame(tick)}
+requestAnimationFrame(tick)})},{threshold:.4});
+document.querySelectorAll('.counters .n').forEach(function(el){co.observe(el)});
+var gal=document.getElementById('gal'),dots=document.getElementById('dots').children;
+gal.addEventListener('scroll',function(){var w=gal.querySelector('figure').offsetWidth+12,i=Math.round(Math.abs(gal.scrollLeft)/w);i=Math.min(Math.max(i,0),dots.length-1);for(var k=0;k<dots.length;k++)dots[k].className=k===i?'on':''});
+</script>
+</body></html>
