@@ -83,7 +83,7 @@ footer nav.footer-links{grid-template-columns:1fr 1fr 1fr!important;gap:2px 8px!
 footer nav.footer-links a{font-size:11px!important;line-height:1.4!important}
 footer p{margin:3px 0!important;font-size:11px}
 footer div[style*="line-height"]{line-height:1.4!important;font-size:11px}
-}.nav{position:relative!important;top:auto!important}</style><script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a||!window.gtag)return;var h=a.getAttribute("href")||"";var n=h.indexOf("wa.me")>-1||h.indexOf("whatsapp.com")>-1?"whatsapp_click":h.indexOf("tel:")==0?"call_click":"";if(n)gtag("event",n,{page_path:location.pathname,link_text:(a.textContent||"").trim().slice(0,40)})},true)</script><script>(function(){var f=document.getElementById("quiz"),o=document.getElementById("out"),w=document.getElementById("wa");
+}.nav{position:relative!important;top:auto!important}</style><script>(function(){var f=document.getElementById("quiz"),o=document.getElementById("out"),w=document.getElementById("wa");
 f.addEventListener("submit",function(e){e.preventDefault();o.hidden=false;var names=["q1","q2","q3","q4","q5"],v={},lab=[];for(var i=0;i<5;i++){var r=f.querySelector('input[name="'+names[i]+'"]:checked');if(!r){o.textContent="أجب عن كل الأسئلة الخمسة أولاً.";return}v[names[i]]=r.value;lab.push(f.querySelectorAll("legend")[i].textContent+" "+r.getAttribute("data-l"))}
 var leak=+v.q3,heat=(+v.q1)+(+v.q2)+(+v.q4),t,d,l;
 if(leak>=1&&heat>=3){t="يبدو أن سطحك يحتاج عزلاً مائياً وحرارياً";d="بقع الماء مع الحرارة المرتفعة تستدعي فحص السطح. الأفضل معالجة التسرب أولاً ثم العزل الحراري.";l='<a href="/services/bitumen-membrane.html">العزل المائي</a> <a href="/services/foam-insulation.html">عزل الفوم</a>'}
