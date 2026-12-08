@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/(.*\\.html)/",
+      "destination": "/$1",
+      "statusCode": 301
+    },
+    {
       "source": "/areas/makkah-awali.html",
       "destination": "https://azlalmadina.site/areas/makkah.html",
       "statusCode": 301
