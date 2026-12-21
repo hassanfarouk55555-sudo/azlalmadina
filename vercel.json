@@ -176,6 +176,166 @@
       "source": "/index.html",
       "destination": "/",
       "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-shafiyah.html",
+      "destination": "https://azlalmadina.site/areas/madinah-quba.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-shafiyah.html",
+      "destination": "https://azlalmadina.site/en/areas/madinah-quba.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-uyun.html",
+      "destination": "https://azlalmadina.site/areas/madinah-uhud.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-uyun.html",
+      "destination": "https://azlalmadina.site/en/areas/madinah-uhud.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-aridh.html",
+      "destination": "https://azlalmadina.site/areas/madinah-hamraa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-aridh.html",
+      "destination": "https://azlalmadina.site/en/areas/madinah-hamraa.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-urwah.html",
+      "destination": "https://azlalmadina.site/areas/madinah-aziziyah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-urwah.html",
+      "destination": "https://azlalmadina.site/en/areas/madinah-aziziyah.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-bani-muawiyah.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-bani-muawiyah",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-bani-muawiyah.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-bani-muawiyah",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-difa.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-difa",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-difa.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-difa",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-faysaliyah.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-faysaliyah",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-faysaliyah.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-faysaliyah",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-iskan.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-iskan",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-iskan.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-iskan",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-khalidiyah.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-khalidiyah",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-khalidiyah.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-khalidiyah",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-masani.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-masani",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-masani.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-masani",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-nakheel.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-nakheel",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-nakheel.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-nakheel",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-nuzhah.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-nuzhah",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-nuzhah.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-nuzhah",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-rawabi.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-rawabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-rawabi.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-rawabi",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-salam.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-salam",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-salam.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-salam",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-salamah.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-salamah",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-salamah.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-salamah",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-taybah.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-taybah",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-taybah.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-taybah",
+      "statusCode": 301
     }
   ],
   "headers": [
