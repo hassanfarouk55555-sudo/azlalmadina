@@ -6,6 +6,46 @@
       "statusCode": 301
     },
     {
+      "source": "/areas/madinah-quba.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-quba",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-quba.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-quba",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-uhud.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-uhud",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-uhud.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-uhud",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-hamraa.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-hamraa",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-hamraa.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-hamraa",
+      "statusCode": 301
+    },
+    {
+      "source": "/areas/madinah-aziziyah.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-aziziyah",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/areas/madinah-aziziyah.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-aziziyah",
+      "statusCode": 301
+    },
+    {
       "source": "/areas/makkah-awali.html",
       "destination": "https://azlalmadina.site/areas/makkah.html",
       "statusCode": 301
@@ -179,42 +219,42 @@
     },
     {
       "source": "/areas/madinah-shafiyah.html",
-      "destination": "https://azlalmadina.site/areas/madinah-quba.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-shafiyah",
       "statusCode": 301
     },
     {
       "source": "/en/areas/madinah-shafiyah.html",
-      "destination": "https://azlalmadina.site/en/areas/madinah-quba.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-shafiyah",
       "statusCode": 301
     },
     {
       "source": "/areas/madinah-uyun.html",
-      "destination": "https://azlalmadina.site/areas/madinah-uhud.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-uyun",
       "statusCode": 301
     },
     {
       "source": "/en/areas/madinah-uyun.html",
-      "destination": "https://azlalmadina.site/en/areas/madinah-uhud.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-uyun",
       "statusCode": 301
     },
     {
       "source": "/areas/madinah-aridh.html",
-      "destination": "https://azlalmadina.site/areas/madinah-hamraa.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-aridh",
       "statusCode": 301
     },
     {
       "source": "/en/areas/madinah-aridh.html",
-      "destination": "https://azlalmadina.site/en/areas/madinah-hamraa.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-aridh",
       "statusCode": 301
     },
     {
       "source": "/areas/madinah-urwah.html",
-      "destination": "https://azlalmadina.site/areas/madinah-aziziyah.html",
+      "destination": "https://azlalmadina.site/areas.html#madinah-urwah",
       "statusCode": 301
     },
     {
       "source": "/en/areas/madinah-urwah.html",
-      "destination": "https://azlalmadina.site/en/areas/madinah-aziziyah.html",
+      "destination": "https://azlalmadina.site/en/areas.html#madinah-urwah",
       "statusCode": 301
     },
     {
@@ -380,6 +420,33 @@
         {
           "key": "cache-control",
           "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/en/guides/(.*)",
+      "headers": [
+        {
+          "key": "x-robots-tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/en/areas/(.*)",
+      "headers": [
+        {
+          "key": "x-robots-tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/en/(reviews|before-after|work-stories|guides).html",
+      "headers": [
+        {
+          "key": "x-robots-tag",
+          "value": "noindex, follow"
         }
       ]
     }
